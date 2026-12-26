@@ -1,4 +1,7 @@
-# 🧠 舒尔特方格
+# 🧠 舒尔特方格（已归档 / Archived）
+
+> [!NOTE]
+> **本仓库已归档**：舒尔特方格与升级版「舒尔特方格 Pro」（多尺寸、Chart.js 数据图表、主题切换）已整合进 [**Game-for-me 小游戏合集**](https://github.com/Huaxiyao/Game-for-me)，推荐直接前往合集体验 👉 [**在线游玩**](https://huaxiyao.github.io/Game-for-me/)。
 
 一个零依赖、纯前端的舒尔特方格专注力训练游戏，单 HTML 文件，双击即用。
 
@@ -48,3 +51,7 @@ open schulte-grid.html    # macOS
 - 计时器基于 `requestAnimationFrame`，后台标签页自动暂停
 - 音效使用 Web Audio API，零音频文件
 - 所有设置和成绩记录通过 `localStorage` 持久化
+
+## 开源许可
+
+本项目采用 [MIT License](./LICENSE) 开源。
